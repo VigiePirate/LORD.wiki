@@ -1,9 +1,12 @@
-(Attention, la numérotation des fonctionnalités a été modifiée par rapport au 1.0 diffusé en privé en pdf, pour faciliter la création des cartes dans le projet. Mise à jour du pdf en cours. Je n'ai repris ici QUE les fonctionnalités.)
+(Attention, la numérotation des fonctionnalités a été modifiée par rapport au 1.0 diffusé en privé en pdf, pour faciliter la création des cartes dans le projet. Mise à jour du pdf en cours. Je n'ai repris ici que les fonctionnalités, il y aura une autre page wiki pour la BDD.)
 
 1. Présentation
 1. Bases de données
 1. Fonctionnalités utilisateurs
-    * 3.1 S'enregistrer
+    * 3.1 S'enregistrer > Champs obligatoires : pseudo, mail, mot de passe, code postal, ville, pays, acceptation
+des conditions générales d’utilisation du service. Le pseudonyme et l’adresse mail doivent être uniques. Le
+mail est enregistré en minuscules. Gestion des caractères spéciaux dans les pseudonymes à améliorer
+apostrophes, tirets... (soit les interdire, soit vérifier qu’ils ne posent plus de problèmes d’affichage, recherche etc.)
     * 3.2 S'identifier
     * 3.3 Modifier son compte
     * 3.4 Réinitialiser son mot de passe

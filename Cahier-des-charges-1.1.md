@@ -21,14 +21,37 @@ ou un texte voyant s’affiche pour lui signaler.
     Demander à changer son pseudonyme (soumis à validation par un modérateur)
 
     * 3.4 Réinitialiser son mot de passe
+    > Envoi de mail avec un lien. Pas d’envoi de mot de passe en clair !
+
     * 3.5 Afficher un utilisateur
+    > Afficher son avatar, son site, sa description, son nombre de rats enregistrés. Liens vers la liste de ses rats et vers sa fiche raterie si existante.
+
 1. Fonctionnalités rats
     * 4.1 Enregistrer une fiche
+    > Voir CDC complet et annexes pour workflow et liste des tests.
+
     * 4.2 Modifier une fiche
+    > Tous les champs peuvent être modifiés par l’utilisateur. En particulier la fiche peut être cédée à un autre
+utilisateur (modification du champ « propriétaire ».) Les modifications apportées par l’utilisateur n’écrasent pas les valeurs précédentes de la fiche tant qu’elles n’ont pas été validées au SAV (stockage dans une table de swap rats_sav) pour protection contre le vandalisme. Appliquer les mêmes vérifications automatiques qu’à l’enregistrement d’une nouvelle fiche.
+
     * 4.3 Consulter une fiche
+    > Afficher les informations sur le rat, sa photo, la liste de ses descendants, le lien vers sa généalogie. Liens vers la fiche de l'éleveur, la fiche des parents, la fiche du propriétaire.
+
     * 4.4 Lister les fiches
+    > Lister ses rats depuis son compte (onglets « Tous mes rats », « Mes femelles », « Mes mâles », « Mes rats décédés », « Mes fiches à corriger »)
+    Lister les enfants d’un rat (à insérer lors de la consultation de la fiche)
+    Afficher les rats dont les fiches sont au SAV, avec une mention (fiche non validée)
+    Lister tous les rats d’un propriétaire depuis sa fiche utilisateur
+    Lister tous les rats nés dans une raterie depuis sa fiche raterie
+    Lister tous les rats d’une portée depuis la fiche portée
+
     * 4.5 Générer la généalogie
+    > Visualisation à améliorer (coloriage des ancêtres communs, aspect ratio...)
+
     * 4.6 Rechercher un ou des rats
+    > Maintien des possibilités actuelles de recherche et ajout d’une recherche par fourchette de date de naissance
+(né avant le..., après le...).
+
 1. Fonctionnalités rateries
     * 5.1 Enregistrer une raterie
     * 5.2 Modifier une raterie

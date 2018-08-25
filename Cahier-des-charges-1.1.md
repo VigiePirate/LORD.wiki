@@ -16,9 +16,9 @@ ou un texte voyant s’affiche pour lui signaler.
 
     * 3.3 Modifier son compte
 > * Changer son mot de passe
-> * changer ses informations personnelles
-> * Changer son adresse mail
-> * Demander à changer son pseudonyme (soumis à validation par un modérateur)
+* changer ses informations personnelles
+* Changer son adresse mail
+* Demander à changer son pseudonyme (soumis à validation par un modérateur)
 
     * 3.4 Réinitialiser son mot de passe
     * 3.5 Afficher un utilisateur

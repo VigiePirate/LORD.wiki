@@ -3,7 +3,8 @@
 1. Présentation
 1. Bases de données
 1. Fonctionnalités utilisateurs
-    * 3.1 S'enregistrer > Champs obligatoires : pseudo, mail, mot de passe, code postal, ville, pays, acceptation
+    * 3.1 S'enregistrer 
+> Champs obligatoires : pseudo, mail, mot de passe, code postal, ville, pays, acceptation
 des conditions générales d’utilisation du service. Le pseudonyme et l’adresse mail doivent être uniques. Le
 mail est enregistré en minuscules. Gestion des caractères spéciaux dans les pseudonymes à améliorer
 apostrophes, tirets... (soit les interdire, soit vérifier qu’ils ne posent plus de problèmes d’affichage, recherche etc.)

@@ -54,28 +54,71 @@ utilisateur (modification du champ « propriétaire ».) Les modifications appor
 
 1. Fonctionnalités rateries
     * 5.1 Enregistrer une raterie
+    > Vérification que l’affixe et le nom sont disponibles, prise en charge des caractères spéciaux (apostrophes, tirets)
+
     * 5.2 Modifier une raterie
+
     * 5.3 Afficher une raterie
+    > Afficher nom du propriétaire, site web, localisation (département ou code postal), présentation. 
+    Boutons pour lister les portées, lister les rats nés sous cet affixe.
+
     * 5.4 S’enregistrer dans l’annuaire
+    > Signaler que le code postal est obligatoire si la raterie souhaite être affichée dans la carte des rateries.
+
 1. Fonctionnalités portées
     * 6.1 Enregistrer une portée
     * 6.2 Modifier une de ses portées
     * 6.3 Afficher une portée
     * 6.4 Ajouter un raton à une de ses portées
+    > Lorsque les informations communes d’une portée ont été saisies (origine, date de naissance, ID des parents), possibilité de générer depuis la fiche portée un formulaire pré-rempli avec ces informations pour l’enregistrement d’un rat de la portée. (Bouton « ajouter un raton » ouvrant un nouvel onglet ?)
+
 1. Fonctionnalités back-office
     * 7.1 Se connecter au back office
+    > Affichage d’un « dashboard » et accès aux listes de rats par statut (validé, en attente action utilisateur, en attente action modérateur)
+
     * 7.2 Lister les fiches jamais traitées (premier passage au SAV)
+    > Afficher la date d’arrivée de la fiche au SAV.
+
     * 7.3 Lister les fiches en attente de validation par un modérateur (après réponse de l’utilisateur)
+    > Afficher la date d’arrivée de la fiche au SAV, la date de la dernière réponse de l’utilisateur, le pseudo du
+modérateur qui traite la fiche. 
+
     * 7.4 Lister les fiches en attente de modification par l’utilisateur
+    > Afficher la date d’arrivée de la fiche au SAV, la date de la dernière intervention d’un modérateur, le pseudo
+du modérateur qui traite la fiche. 
+
     * 7.5 Intervenir sur une fiche rat
+    > Changer le statut d’une fiche (« en attente d’action d’un modérateur », « en attente de modification
+par l’utilisateur ».) 
+    Déclencher une communication avec l’utilisateur (envoi d’un mail et/ou d’un message privé.)
+    Les actions déclenchent la mise à jour de la « date de dernière modification. »
+
     * 7.6 Intervenir sur une fiche portée
+    > Idem
+
     * 7.7 Intervenir sur une fiche raterie
+    > Idem
+
     * 7.8 Intervenir sur un utilisateur
+    > Editer les informations de la fiche (pseudo, mail, etc.), déclencher une procédure de régénération de mot de
+passe. Ajout d’un commentaire consultable uniquement par les modérateurs. (Informations confidentielles, avertissements...)
+
     * 7.9 Communiquer avec un utilisateur
+    > Envoyer un message privé ou un mail à l’utilisateur depuis une de ses fiches en attente, depuis son profil.
+
 1. Fonctionnalités autres
     * 8.1 Messagerie interne
+    > Possibilité d’envoyer un message privé à un autre utilisateur depuis sa fiche. Consultation des messages reçus,
+suppression d’un message, etc.
+
     * 8.2 Calcul et affichage de statistiques
+    > Onglet statistiques du site. Voir annexes.
+
     * 8.3 Responsiveness
     * 8.4 Edition des pages statiques depuis le SAV
     * 8.5 Courbe de poids
     * 8.6 Autres fonctionnalités mineures
+    > Redimensionnement auto des photos (avec imagemagick ?)
+    Génération d’un PDF pour les généalogies
+    Impression d’une fiche
+    Conserver des brouillons de fiches avant envoi au SAV

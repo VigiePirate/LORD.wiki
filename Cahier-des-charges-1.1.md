@@ -8,8 +8,18 @@
 des conditions générales d’utilisation du service. Le pseudonyme et l’adresse mail doivent être uniques. Le
 mail est enregistré en minuscules. Gestion des caractères spéciaux dans les pseudonymes à améliorer
 apostrophes, tirets... (soit les interdire, soit vérifier qu’ils ne posent plus de problèmes d’affichage, recherche etc.)
+
     * 3.2 S'identifier
+> Identification par mail + mot de passe. Mail insensible à la casse. Lors de la connexion, si
+l’utilisateur possède des fiches en attente d’action de sa part, un popup, une notification en ligne
+ou un texte voyant s’affiche pour lui signaler.
+
     * 3.3 Modifier son compte
+> * Changer son mot de passe
+> * changer ses informations personnelles
+> * Changer son adresse mail
+> * Demander à changer son pseudonyme (soumis à validation par un modérateur)
+
     * 3.4 Réinitialiser son mot de passe
     * 3.5 Afficher un utilisateur
 1. Fonctionnalités rats
